@@ -1,7 +1,7 @@
 # ktc-ktfmt
 
 A standalone local [Kotlin Toolchain](https://github.com/JetBrains/kotlin-toolchain)
-plugin for ktfmt 0.65. Pinned and tested with Kotlin Toolchain **0.13.0**.
+plugin for ktfmt 0.65. Pinned and tested with Kotlin Toolchain **0.14.1**.
 Includes a real consumer example, a reusable module template, and producer metadata
 for source-based plugin installers. This is an independent repository.
 
@@ -131,7 +131,7 @@ Dependabot tracks action updates. Local verification is recorded in
 - [ktfmt 0.65 release](https://github.com/Kotlin/ktfmt/releases/tag/v0.65)
 - [ktfmt formatter API at the pinned tag](https://github.com/Kotlin/ktfmt/blob/v0.65/core/src/main/kotlin/org/jetbrains/kotlinx/ktfmt/format/Formatter.kt)
 - [ktfmt formatting options](https://github.com/Kotlin/ktfmt/blob/v0.65/core/src/main/kotlin/org/jetbrains/kotlinx/ktfmt/format/FormattingOptions.kt)
-- [Toolchain 0.13.0](https://github.com/JetBrains/kotlin-toolchain/tree/v0.13.0)
+- [Toolchain 0.14.1](https://github.com/JetBrains/kotlin-toolchain/tree/v0.14.1)
 
 Apache-2.0; see [LICENSE](LICENSE). Upstream dependencies retain their own licenses.
 
