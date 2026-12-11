@@ -1,7 +1,7 @@
 # ktc-ktfmt
 
 A standalone local [Kotlin Toolchain](https://github.com/JetBrains/kotlin-toolchain)
-plugin for ktfmt 0.65. Pinned and tested with Kotlin Toolchain **0.14.1**.
+plugin for ktfmt 0.65. Tested with Kotlin Toolchain **0.14.1 and 0.15.0**.
 Includes a real consumer example, a reusable module template, and producer metadata
 for source-based plugin installers. This is an independent repository.
 
@@ -27,17 +27,19 @@ on formatting conventions.
 
 ## Install in another project
 
+Use `ktc-plugins` 0.4.0 or later to read the tested toolchain versions.
+
 From your consumer project, use the [ktc-plugins installer](https://github.com/Heapy/ktc-plugins):
 
 ```sh
-./ktc-plugins add Heapy/ktc-ktfmt --branch main --enable-in app
+./ktc-plugins add Heapy/ktc-ktfmt --tag v0.2.1 --enable-in app
 ```
 
 Replace `app` with your consumer module path. The root [`ktc-plugin.yaml`](ktc-plugin.yaml)
 declares selector `ktfmt`, module `plugins/ktfmt`, and `LICENSE`; the installer registers
 and enables the plugin automatically. Commit the generated manifest, lockfile, and vendored
 sources. The lockfile pins the resolved commit; use `--commit <full-40-character-SHA>`
-instead of `--branch main` to select a specific revision. Templates are copied separately.
+instead of `--tag v0.2.1` to select a specific revision. Templates are copied separately.
 
 For manual installation:
 
@@ -131,7 +133,7 @@ Dependabot tracks action updates. Local verification is recorded in
 - [ktfmt 0.65 release](https://github.com/Kotlin/ktfmt/releases/tag/v0.65)
 - [ktfmt formatter API at the pinned tag](https://github.com/Kotlin/ktfmt/blob/v0.65/core/src/main/kotlin/org/jetbrains/kotlinx/ktfmt/format/Formatter.kt)
 - [ktfmt formatting options](https://github.com/Kotlin/ktfmt/blob/v0.65/core/src/main/kotlin/org/jetbrains/kotlinx/ktfmt/format/FormattingOptions.kt)
-- [Toolchain 0.14.1](https://github.com/JetBrains/kotlin-toolchain/tree/v0.14.1)
+- [Toolchain 0.15.0](https://github.com/JetBrains/kotlin-toolchain/tree/v0.15.0)
 
 Apache-2.0; see [LICENSE](LICENSE). Upstream dependencies retain their own licenses.
 

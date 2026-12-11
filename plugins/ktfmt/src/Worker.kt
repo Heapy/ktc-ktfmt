@@ -11,7 +11,7 @@ import java.nio.file.Path
  */
 internal fun runInWorker(root: Path, settings: KtfmtSettings, format: Boolean) {
     val loader = KtfmtSettings::class.java.classLoader
-    check(loader is URLClassLoader) { "Expected Kotlin Toolchain 0.14.1's URL plugin classloader" }
+    check(loader is URLClassLoader) { "Expected Kotlin Toolchain's URL plugin classloader" }
     val classpath = loader.urLs.joinToString(File.pathSeparator) { Path.of(it.toURI()).toString() }
     val executableName = if (File.separatorChar == '\\') "java.exe" else "java"
     val java = settings.javaExecutable.ifBlank {
